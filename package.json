@@ -1,0 +1,43 @@
+{
+  "name": "playwright-real-profile",
+  "version": "1.0.0",
+  "description": "Launch or attach Playwright to your real Chrome profile (cookies, logins, extensions) via a user-data-dir link shim.",
+  "type": "module",
+  "license": "MIT",
+  "author": "oloapozram",
+  "main": "src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./attach": "./src/attach.mjs"
+  },
+  "bin": {
+    "playwright-real-profile": "bin/cli.mjs"
+  },
+  "files": [
+    "src",
+    "bin",
+    "scripts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "open": "node bin/cli.mjs open",
+    "attach": "node bin/cli.mjs attach"
+  },
+  "keywords": [
+    "playwright",
+    "chrome",
+    "cdp",
+    "automation",
+    "real-profile",
+    "user-data-dir",
+    "junction",
+    "symlink"
+  ],
+  "peerDependencies": {
+    "playwright": ">=1.40.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
